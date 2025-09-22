@@ -1,0 +1,5 @@
+main: main.lua
+name: CookRottenFlesh
+author: TheGamingMahi
+version: 1.0
+description: Allows smelting Rotten Flesh into Leather (or another item) in furnaces.

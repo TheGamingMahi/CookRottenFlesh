@@ -1,0 +1,12 @@
+# config.yml
+# Set to false to disable the plugin entirely
+plugin-enabled: true
+
+# The item name (from org.bukkit.Material) that Rotten Flesh should smelt into.
+# Examples: LEATHER, IRON_NUGGET, GOLD_NUGGET, COOKED_BEEF, STONE
+# Make sure the name matches exactly (case-sensitive).
+output-item: LEATHER
+
+# The amount of experience (XP) the player gains from smelting one Rotten Flesh.
+# Must be a number greater than or equal to 0. Default is 0.1
+experience: 0.1
